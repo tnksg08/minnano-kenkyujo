@@ -1,0 +1,202 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.3">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!doctype html&gt;</p>
+<p class="p1">&lt;html lang="ja"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta charset="utf-8" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width,initial-scale=1" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;title&gt;みんなの研究所 — 誰もが研究者になれる場所&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="description" content="匿名アバターで始める研究コミュニティ。ギンギンギラギラ投資／ドリーム投資／ドキドキワクワク投資を提供。" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* --- ベーシックなリセット &amp; レイアウト --- */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>:root{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--accent:#2b6cb0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--muted:#666;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--bg:#f7f9fc;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--card:#fff;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>--maxw:1000px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-family: "Segoe UI", Roboto, "Hiragino Kaku Gothic ProN", Meiryo, sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>*{box-sizing:border-box}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>body{margin:0;background:var(--bg);color:#111;line-height:1.6}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.wrap{max-width:var(--maxw);margin:0 auto;padding:28px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.brand{display:flex;align-items:center;gap:12px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.logo{width:48px;height:48px;border-radius:8px;background:linear-gradient(135deg,var(--accent),#5aa1e6);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>h1{margin:0;font-size:1.5rem}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>p.lead{color:var(--muted);margin:8px 0 20px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.card{background:var(--card);padding:16px;border-radius:10px;box-shadow:0 6px 18px rgba(10,20,30,0.06)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.full{grid-column:1/-1}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.plans{display:flex;flex-direction:column;gap:12px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.plan{padding:12px;border-radius:8px;border:1px solid #eee}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.cta{display:inline-block;background:var(--accent);color:#fff;padding:10px 14px;border-radius:8px;text-decoration:none}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>footer{margin-top:28px;padding:18px 0;text-align:center;color:var(--muted);font-size:0.9rem}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>nav a{color:var(--muted);text-decoration:none;margin-left:12px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.toggle{display:flex;gap:8px;flex-wrap:wrap}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.small{font-size:0.9rem;color:var(--muted)}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* responsive */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>@media(max-width:800px){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.grid{grid-template-columns:1fr}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>header{flex-direction:column;align-items:flex-start}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.brand{gap:8px}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* simple avatar placeholder */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.avatar{width:56px;height:56px;border-radius:50%;background:#e6eef9;display:flex;align-items:center;justify-content:center;color:var(--accent);font-weight:700}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* accordion */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.qa .q{cursor:pointer;padding:10px 8px;border-radius:6px;background:#fbfdff;border:1px solid #eef6ff}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.qa .a{display:none;padding:10px;border-left:3px solid var(--accent);margin-top:8px;background:#fff}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;div class="wrap"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;header&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="brand"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="logo"&gt;MR&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;h1&gt;みんなの研究所&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="small"&gt;誰もが研究者になれる場所&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;nav&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a href="#about"&gt;概要&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a href="#plans"&gt;投資プラン&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a href="#features"&gt;AI機能&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;a href="#contact"&gt;参加&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/nav&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section class="grid"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h2&gt;匿名アバターで始める、新しい研究コミュニティ&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="lead"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>アバターを使って匿名でスタート。気になる人と話してみて、もっと話したい相手と相互フォローしたら互いの情報を共有できます。</p>
+<p class="p1"><span class="Apple-converted-space">          </span>年齢や経歴に関係なく「好き」を深めることで、誰でも研究者になれます。</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p class="small"&gt;まずはコミュニティ運営から開始し、順次クラウドファンディング機能を導入予定です（初期は応募のみ）。&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="margin-top:12px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;a class="cta" href="#contact"&gt;今すぐ参加（仮）&lt;/a&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h3&gt;簡単デモ：匿名プロフィール&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div style="display:flex;gap:12px;align-items:center"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="avatar"&gt;A&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div style="font-weight:600"&gt;アバター名：Curio&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="small"&gt;興味：街の植物観察 / 週2回のフィールドノート&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card full" id="about"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h3&gt;研究の定義（当サービスでの定義）&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p&gt;研究とは堅苦しい学術行為ではなく、「自分の好きなもの・気になることを深掘りする行為」です。ゲーム解析、町歩き、日常の疑問解決など、身近な問いから始められます。&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card" id="plans"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h3&gt;支援・投資プラン（3種）&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="plans"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="plan"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;strong&gt;ギンギンギラギラ投資（小中高生向け）&lt;/strong&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="small"&gt;対象：小中高生。少額で多くの研究を支援します。AIが将来性分析と成果報告を自動生成し、支援の透明性を高めます。&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="plan"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;strong&gt;ドリーム投資（大学生・大学院生向け）&lt;/strong&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="small"&gt;対象：大学生・大学院生。中〜高額の投資で多くの研究を支援します。AIによる将来性評価と成果報告で支援判断を支援。&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;div class="plan"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;strong&gt;ドキドキワクワク投資（社会人向け）&lt;/strong&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="small"&gt;対象：社会人。中〜高額の投資で多くの研究を支援します。AIが投資者向けのリターン設計／将来性評価／成果報告を自動生成します。&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card" id="features"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h3&gt;主なAI機能&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li&gt;自動翻訳：研究内容を自動で多言語に変換&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li&gt;研究将来性評価：AIが研究の可能性を分析して投資判断の参考にする&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li&gt;成果報告自動生成：研究の進捗・成果をAIが要約し、年齢層に合わせて読者向けに変換（すべての投資形式で導入）&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;li&gt;モデレーション支援：匿名での不適切発言を検出・通知する自動システム&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card full"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h3&gt;セキュリティ・運用ルール（概要）&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="small"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;匿名運用：アバター中心、個人情報は公開しない&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;未成年対応：18歳未満は投資上限を設定、保護者同意を必須に&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;データ保護：暗号化と定期監査を実施予定&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div class="card full"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h3&gt;想定される課題&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="small"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;匿名性の悪用（秩序維持のためのAIモデレーションと通報、段階的なアカウント停止）&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;学内（例：三田）での金銭授受に関する倫理的・規則的問題（校内ルールとの整合が必要）&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;li&gt;データセキュリティとクラウドストレージ費用（コスト試算が重要）&lt;/li&gt;</p>
+<p class="p1"><span class="Apple-converted-space">          </span>&lt;/ul&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;section class="wrap card" id="contact" style="margin-top:18px"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;h3&gt;参加・お問い合わせ&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p class="small"&gt;まずはコミュニティに参加してみてください。招待リンク／SNSをここに掲載してください（例：Instagram / Twitter / Discord）。&lt;/p&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;!-- 簡易お問い合わせ（メールリンク or フォーム設置は別途バックエンドが必要） --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p style="margin-top:12px"&gt;&lt;a class="cta" href="mailto:your@email.example?subject=みんなの研究所参加希望"&gt;メールで問い合わせる（仮）&lt;/a&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p class="small" style="margin-top:8px"&gt;注意：本ページはプロトタイプです。フォームや課金機能は開発時に別途実装してください。&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;footer&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div&gt;初期はコミュニティ運営中心 → 将来的にクラウドファンディング機能を段階的に導入予定。&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;div style="margin-top:8px" class="small"&gt;静的HTMLとして公開する場合は GitHub Pages 等でホスティングできます（手順は公式ドキュメント参照）。&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/footer&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>// 簡易アコーディオン（必要であれば拡張）</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.querySelectorAll('.qa .q').forEach(q=&gt;{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>q.addEventListener('click',()=&gt;{</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const a=q.nextElementSibling;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if(!a) return;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>a.style.display = (a.style.display==='block')? 'none' : 'block';</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// ハッシュリンクのスムーススクロール</p>
+<p class="p1"><span class="Apple-converted-space">    </span>document.querySelectorAll('a[href^="#"]').forEach(a=&gt;{</p>
+<p class="p1"><span class="Apple-converted-space">      </span>a.addEventListener('click', e=&gt;{</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const href = a.getAttribute('href');</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if(href === '#') return;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const target = document.querySelector(href);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>if(target){</p>
+<p class="p1"><span class="Apple-converted-space">          </span>e.preventDefault();</p>
+<p class="p1"><span class="Apple-converted-space">          </span>window.scrollTo({top: target.getBoundingClientRect().top + window.scrollY - 20, behavior:'smooth'});</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p1"><span class="Apple-converted-space">    </span>});</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
